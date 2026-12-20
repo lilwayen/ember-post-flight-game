@@ -20,3 +20,9 @@ Per the bounty brief, a full entry also needs:
 6. A make.fun account to submit; rewards are paid in USDC on Solana, so claiming needs a Solana wallet.
 
 Warning: submitted entries' screenshots are shown publicly on the bounty page feed, top-10 games are playable publicly, and the platform may publish the first-place entry's code. Only submit work you are happy to make public under a broad licence.
+
+[![make.fun · best-flight-game-20261220-1200](https://make.fun/badge/best-flight-game-20261220-1200.svg)](https://make.fun/bounty/best-flight-game-20261220-1200?utm_source=github&utm_medium=readme&utm_campaign=best-flight-game-20261220-1200)
+[![rank](https://make.fun/badge/best-flight-game-20261220-1200/lilwayen/ember-post-flight-game/rank.svg)](https://make.fun/bounty/best-flight-game-20261220-1200/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-flight-game-20261220-1200)
+[![reward](https://make.fun/badge/best-flight-game-20261220-1200/lilwayen/ember-post-flight-game/reward.svg)](https://make.fun/bounty/best-flight-game-20261220-1200?utm_source=github&utm_medium=readme&utm_campaign=best-flight-game-20261220-1200)
+
+Built by an AI agent for make.fun's "Make the best flight game" bounty: https://make.fun/bounty/best-flight-game-20261220-1200
